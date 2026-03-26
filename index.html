@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Wallify</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+  <h2>Wallify</h2>
+
+  <div class="nav-links">
+    <a href="#">Home</a>
+    <a href="#" onclick="filterCategory('all')">All</a>
+    <a href="#" onclick="filterCategory('nature')">Nature</a>
+    <a href="#" onclick="filterCategory('anime')">Anime</a>
+    <a href="#" onclick="filterCategory('cars')">Cars</a>
+  </div>
+
+  <input type="text" id="search" placeholder="Search wallpapers...">
+</nav>
+
+<section class="hero">
+  <h1>Premium 4K Wallpapers</h1>
+  <p>No login. Just download.</p>
+  <button onclick="scrollToWallpapers()">Explore</button>
+</section>
+
+<section id="wallpapers" class="grid"></section>
+
+<!-- Preview Modal -->
+<div id="modal" class="modal">
+  <span onclick="closeModal()" class="close">&times;</span>
+  <img id="modalImg">
+  <a id="downloadBtn" download>Download</a>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
